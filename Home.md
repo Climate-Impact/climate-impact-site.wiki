@@ -8,7 +8,7 @@ Welcome to the climate-impact-site wiki!
 * An IOS app on the App Store (Xamarin / Unity / Native)
 
 
-Things to do next:
+## Things to do next
 * Setup php website
 * Setup directus api and database
 * implement One Time Events
